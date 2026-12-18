@@ -1,0 +1,14 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0\fswiss\fcharset0 Segoe UI;}}
+{\colortbl;\red15\green23\blue42;\red37\green99\blue235;\red71\green85\blue105;}
+\viewkind4\uc1\pard\sa200\sl276\slmult1\cf2\b\f0\fs32 EVG CRM \endash  Latest Updates & Enhancements\par
+\cf3\b0\fs20 Release Summary\par
+\pard\sa140\sl276\slmult1\cf1\fs22
+\bullet\tab\b Admin 2FA Security:\b0  Added Email OTP two-factor authentication for Admin logins (activates automatically when Admin SMTP is configured).\par
+\bullet\tab\b Forgot & Change Password:\b0  Added self-service password reset via email and an Admin Settings \b Change Password\b0  option.\par
+\bullet\tab\b Redesigned Login Screen:\b0  Modern, mobile-responsive login page featuring a dynamic admin-uploaded brand logo and animated globe.\par
+\bullet\tab\b Liquid Glass UI & Mobile Responsiveness:\b0  Upgraded the dashboard, top bar, sidebar, tables, cards, and modals with a clean translucent glass look and full mobile support.\par
+\bullet\tab\b Collapsible Icon Sidebar & Top Profile Menu:\b0  Added a desktop sidebar collapse toggle (mini icon rail), section-specific icons, top-right profile/Sign Out dropdown using the uploaded favicon, and a \b Developed by Deytal\b0  footer link.\par
+\bullet\tab\b Dashboard Chart Tooltips:\b0  Added interactive hover tooltips on the Lead Status Distribution chart.\par
+\bullet\tab\b PWA & Windows Desktop App (.exe):\b0  Enabled installable PWA support and added a lightweight \b Desktop App (.exe)\b0  download option in the top bar.\par
+}
